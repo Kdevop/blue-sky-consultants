@@ -12,7 +12,11 @@ weighted scoring, genre analysis, and continent-based breakdowns.
 
 REQUIREMENTS
 ------------
-Before running this project, you need to install the following Python packages:
+Installation Command to install the required libraries:
+  pip install -r requirements.txt
+
+  Or manually:
+  pip install streamlit pandas numpy requests plotly prefect python-dotenv
 
 Required Python Packages:
   - streamlit
